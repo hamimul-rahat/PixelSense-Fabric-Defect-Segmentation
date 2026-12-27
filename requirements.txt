@@ -1,0 +1,8 @@
+ultralytics>=8.3.0
+segmentation-models-pytorch>=0.3.3
+gradio>=4.0
+numpy
+pandas
+pillow
+matplotlib
+pyyaml
