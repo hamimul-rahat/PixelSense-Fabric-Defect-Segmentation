@@ -12,7 +12,7 @@ PixelSense finds needle marks, holes, missing yarn and stains in fabric photos, 
 | U-Net | 0.46 | 84% | 15% |
 | **DeepLabV3+** | **0.51** | **86%** | **12%** |
 
-Tested on 235 photos. Details are in the [report](report/PixelSense_Report.pdf).
+Trained on 1,017 photos and tested on 235 others. Details are in the [report](report/PixelSense_Report.pdf).
 
 ## How to run
 
